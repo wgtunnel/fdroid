@@ -2,8 +2,8 @@ AuthorName: wgtunnel
 Categories:
     - Connectivity
     - Security
-CurrentVersion: 5.9.2-nightly+git.dc2f475
-CurrentVersionCode: 51660
+CurrentVersion: 5.9.2-nightly+git.9e6184a
+CurrentVersionCode: 51661
 Description: |
     Nightly development build of WG Tunnel.
 
