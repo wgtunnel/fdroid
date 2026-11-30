@@ -1,11 +1,11 @@
 {
   "repo": {
-    "timestamp": 1795951462542
+    "timestamp": 1796009450603
   },
   "packages": {
     "com.zaneschepke.wireguardautotunnel.nightly": {
       "versions": {
-        "533f02bde23e4a9a8f1c89f20d57e3d76f1a90022131d608bcccde4fd03d5d2d": {
+        "a42ecbebc180964d00ddba13617dc889b90dcf11fae305abcbd13eb07f27951b": {
           "releaseChannels": null
         }
       }
