@@ -1,0 +1,54 @@
+What's new:
+- Disallowed IPs: exclude ranges from a tunnel's Allowed IPs
+- Multihop: each destination goes through the hop that covers it best, plus MTU fixes
+- DNS over HTTPS authentication support
+- Auto-tunnel treats Wi-Fi without internet as mobile data, and waits during Android Auto
+- More reliable tunnel recovery and IPv6 fallback
+- Fixes for Always-on VPN, restore on boot, and Meta Quest split tunneling
+
+### ❤️ Thank you to our sponsors
+[BlancVPN](https://getblancvpn.com)
+
+WG Tunnel is made possible by its sponsors. [Become a sponsor](https://wgtunnel.com/sponsors/)
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`4d4072a`](https://github.com/wgtunnel/android/commit/4d4072a63891ac48ce55f111b98817777997cb83) - **auto-tunnel**: treat Wi-Fi without internet as mobile data *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1504 opened by @JGJ52*
+- [`e75d26b`](https://github.com/wgtunnel/android/commit/e75d26baed89c982332cbacea6d6eefdc5392898) - **dns**: mention DoH authentication in the endpoint hint *(commit by @zaneschepke)*
+- [`9e6184a`](https://github.com/wgtunnel/android/commit/9e6184a555a4b3713762f4ca97a9f7cac25fff4c) - add Disallowed IPs to the peer editor *(commit by @zaneschepke)*
+
+### :bug: Bug Fixes
+- [`c74452d`](https://github.com/wgtunnel/android/commit/c74452d610b79974b79eb3b6e18bff0d26c1bc2d) - **network**: seed Wi-Fi state on startup *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1602 opened by @mariusmuja*
+- [`0647e2d`](https://github.com/wgtunnel/android/commit/0647e2d73ed65400af482182d604219318027998) - **startup**: make Always-on and restore on boot independent *(commit by @zaneschepke)*
+- [`589596a`](https://github.com/wgtunnel/android/commit/589596a749f5dac925551098339d8d80393d154d) - **recovery**: report network validation to core *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1599 opened by @tbehrens97*
+- [`dc2f475`](https://github.com/wgtunnel/android/commit/dc2f475f2dbd4b32460d3d57900059ee182c0634) - **auto-tunnel**: delay switching during Android Auto *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1508 opened by @nelsonjw1*
+- [`a91ed6f`](https://github.com/wgtunnel/android/commit/a91ed6fc0708723014afc569834237830c73b9f4) - split tunneling app list crashing on Meta Quest *(PR #1610 by @ruViolence)*
+- [`2192d99`](https://github.com/wgtunnel/android/commit/2192d9901f1992b3333dc2a9b9b1a90f230f6874) - **security**: harden remote control and drop unused permission *(commit by @zaneschepke)*
+
+### :recycle: Refactors
+- [`03dc612`](https://github.com/wgtunnel/android/commit/03dc612ab8c9af111018e9f844ec3571f24fd63d) - drop unused derivedStateOf in app list icon *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`6e39d8a`](https://github.com/wgtunnel/android/commit/6e39d8a0412e1b266a157a735243e4cbcc03b75a) - bump gradle wrapper *(commit by @zaneschepke)*
+- [`539d3e8`](https://github.com/wgtunnel/android/commit/539d3e894253d6660cb53fad2de87e49ae0e8b25) - **deps**: bump actions/setup-go from 7.0.0 to 7.1.0 *(PR #1592 by @dependabot[bot])*
+- [`9118fc5`](https://github.com/wgtunnel/android/commit/9118fc5705312b4a79e28c9da0d98121c888c713) - **deps**: bump ruby/setup-ruby from 1.338.0 to 1.343.0 *(PR #1591 by @dependabot[bot])*
+- [`fa1f331`](https://github.com/wgtunnel/android/commit/fa1f331b628c2ced4d5fd1164aaa85b9acdcaa15) - bump core, ktor, sonner *(commit by @zaneschepke)*
+- [`5d122bc`](https://github.com/wgtunnel/android/commit/5d122bc354709912f330b4e03cef609fd83a1574) - **deps**: bump ruby/setup-ruby from 1.343.0 to 1.344.0 *(PR #1607 by @dependabot[bot])*
+- [`96fcdfb`](https://github.com/wgtunnel/android/commit/96fcdfbc39d7b075b8861d6c30aaa465bd323d56) - **deps**: bump core and ktfmt *(commit by @zaneschepke)*
+- [`0671fa4`](https://github.com/wgtunnel/android/commit/0671fa48350978fb1ec26f5614329be5a07270e7) - **deps**: bump ruby/setup-ruby from 1.344.0 to 1.345.0 *(PR #1614 by @dependabot[bot])*
+- [`318c5f9`](https://github.com/wgtunnel/android/commit/318c5f9a07f79a87194ccddfe86ef7434a859c09) - release 5.10.0 *(commit by @zaneschepke)*
+
