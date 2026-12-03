@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796182511571,
+    "timestamp": 1796268717298,
     "version": 30000,
     "name": "WG Tunnel Repository",
     "icon": "icon.png",
@@ -58,8 +58,8 @@
         "Connectivity",
         "Security"
       ],
-      "suggestedVersionName": "5.10.1-nightly+git.84c8990",
-      "suggestedVersionCode": "51765",
+      "suggestedVersionName": "5.10.1-nightly+git.6a3f74a",
+      "suggestedVersionCode": "51766",
       "description": "Nightly development build of WG Tunnel.\n\n<b>Features</b>\n\n- Same as WG Tunnel, with additional features and fixes not yet available in the stable release\n- Separate app ID so it can be installed alongside the stable release\n",
       "issueTracker": "https://github.com/wgtunnel/wgtunnel/issues",
       "license": "MIT",
@@ -68,9 +68,9 @@
       "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "webSite": "https://wgtunnel.com",
       "added": 1795370233466,
-      "icon": "com.zaneschepke.wireguardautotunnel.nightly.51765.png",
+      "icon": "com.zaneschepke.wireguardautotunnel.nightly.51766.png",
       "packageName": "com.zaneschepke.wireguardautotunnel.nightly",
-      "lastUpdated": 1796182494693,
+      "lastUpdated": 1796268689096,
       "localized": {
         "en-US": {
           "featureGraphic": "featureGraphic_vlYqv7_KFoXZ-D1eoRMHWaT6K7i1Ra7fLksYNnEIjfo=.png",
@@ -88,7 +88,7 @@
             "9.png"
           ],
           "tvBanner": "tvBanner_fXn7yHbY5IzQXns7Jk9ZnKSYAPCfU_CgY-pCGsuohKw=.png",
-          "whatsNew": "Nightly build for the latest development version of the app.\n\nSHA-256 fingerprints for the 4096-bit signing certificate:\n```sh\n5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80\n```\n\nTo verify fingerprint:\n```sh\napksigner verify --print-certs [path to APK file] | grep SHA-256\n```\n\n### Changelog\n### :bug: Bug Fixes\n- [`84c8990`](https://github.com/wgtunnel/android/commit/84c899084c378559df950b7f077139066853bbb8) - **standalone**: don't let a stuck DownloadManager hang the update *(c"
+          "whatsNew": "Nightly build for the latest development version of the app.\n\nSHA-256 fingerprints for the 4096-bit signing certificate:\n```sh\n5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80\n```\n\nTo verify fingerprint:\n```sh\napksigner verify --print-certs [path to APK file] | grep SHA-256\n```\n\n### Changelog\n### :recycle: Refactors\n- [`6a3f74a`](https://github.com/wgtunnel/android/commit/6a3f74afcb4f70c29e24e209d3b5b7920fab7b6a) - remove self broadcast for direct permission check *(commit by @za"
         }
       }
     }
@@ -1198,9 +1198,9 @@
     ],
     "com.zaneschepke.wireguardautotunnel.nightly": [
       {
-        "added": 1796182494693,
-        "apkName": "wgtunnel-nightly_5.10.1-nightlygit.84c8990.apk",
-        "hash": "8a6d66d7663d1f567c658cb86c642a8d22dc6e29da975712acd7f6c6246b7351",
+        "added": 1796268689096,
+        "apkName": "wgtunnel-nightly_5.10.1-nightlygit.6a3f74a.apk",
+        "hash": "c29fe772319b52aa4c40710d375bb7a6d6ad507689505d4468f57a62b618cd0d",
         "hashType": "sha256",
         "minSdkVersion": 26,
         "nativecode": [
@@ -1212,7 +1212,7 @@
         "packageName": "com.zaneschepke.wireguardautotunnel.nightly",
         "sig": "21dad82894453bd1db3f09179d247e3c",
         "signer": "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80",
-        "size": 56563322,
+        "size": 56563326,
         "targetSdkVersion": 37,
         "uses-permission": [
           [
@@ -1308,8 +1308,8 @@
             28
           ]
         ],
-        "versionCode": 51765,
-        "versionName": "5.10.1-nightly+git.84c8990"
+        "versionCode": 51766,
+        "versionName": "5.10.1-nightly+git.6a3f74a"
       },
       {
         "added": 1796111515885,
