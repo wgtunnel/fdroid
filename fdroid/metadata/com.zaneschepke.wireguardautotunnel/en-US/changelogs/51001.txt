@@ -1,0 +1,33 @@
+What's new:
+- Faster encrypted tunnel DNS DoT lookups
+- Bugfix for encrypted tunnel DNS failing with split tunneling
+- Bugfix for in-app updates hanging on some Android TV devices
+- Removed unused permissions
+
+### ❤️ Thank you to our sponsors
+[BlancVPN](https://getblancvpn.com)
+
+WG Tunnel is made possible by its sponsors. [Become a sponsor](https://wgtunnel.com/sponsors/)
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :bug: Bug Fixes
+- [`84c8990`](https://github.com/wgtunnel/android/commit/84c899084c378559df950b7f077139066853bbb8) - **standalone**: don't let a stuck DownloadManager hang the update *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1617 opened by @jdevrie*
+- [`f7a3c02`](https://github.com/wgtunnel/android/commit/f7a3c026eacddd48c7a8cdbb5ed45c41470f9e44) - **dns**: bump core for DoT and split tunneling DNS fixes *(commit by @zaneschepke)*
+
+### :recycle: Refactors
+- [`6a3f74a`](https://github.com/wgtunnel/android/commit/6a3f74afcb4f70c29e24e209d3b5b7920fab7b6a) - remove self broadcast for direct permission check *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`7d967d1`](https://github.com/wgtunnel/android/commit/7d967d1ee57a39bd945e4b8857a9d8e60de81d9f) - release 5.10.1 *(commit by @zaneschepke)*
+
