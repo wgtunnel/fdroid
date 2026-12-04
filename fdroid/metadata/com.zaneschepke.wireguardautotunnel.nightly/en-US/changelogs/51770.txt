@@ -1,0 +1,19 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :bug: Bug Fixes
+- [`67a5098`](https://github.com/wgtunnel/android/commit/67a5098d0a20da7ede9082d7aa406e667e2b414e) - **dns**: bump core for DoT and DoH tunnel dns fixes *(commit by @zaneschepke)*
+
+### :recycle: Refactors
+- [`7266036`](https://github.com/wgtunnel/android/commit/72660367341f8edc3986069669ad40e1cbb306b7) - **settings**: split general settings into focused tables *(commit by @zaneschepke)*
+
