@@ -1,0 +1,35 @@
+What's new:
+- Choose what shows under tunnels on the main screen with new Tunnel details customization
+- Packet TTL setting under Advanced, to help hide hotspot sharing
+- Faster, more reliable encrypted tunnel DNS (DoT and DoH)
+- Proxy settings validation
+- More reliable backup and restore
+- Various fixes and dependency updates
+
+### ❤️ Thank you to our sponsors
+[BlancVPN](https://getblancvpn.com)
+
+WG Tunnel is made possible by its sponsors. [Become a sponsor](https://wgtunnel.com/sponsors/)
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :bug: Bug Fixes
+- [`67a5098`](https://github.com/wgtunnel/android/commit/67a5098d0a20da7ede9082d7aa406e667e2b414e) - **dns**: bump core for DoT and DoH tunnel dns fixes *(commit by @zaneschepke)*
+
+### :recycle: Refactors
+- [`7266036`](https://github.com/wgtunnel/android/commit/72660367341f8edc3986069669ad40e1cbb306b7) - **settings**: split general settings into focused tables *(commit by @zaneschepke)*
+- [`d95d3f2`](https://github.com/wgtunnel/android/commit/d95d3f2b1930fed4d9a655dff504429d9b7990e9) - improve proxy config validation *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`ba6c5bf`](https://github.com/wgtunnel/android/commit/ba6c5bf50fba5319a3068768e1e094c17de89df7) - **deps**: bump compose, kotlin, gradle wrapper *(commit by @zaneschepke)*
+- [`d3fd338`](https://github.com/wgtunnel/android/commit/d3fd338d1ed5a7ad1998029d2c8da1d8f725f542) - release 5.11.0 *(commit by @zaneschepke)*
+
