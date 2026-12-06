@@ -1,0 +1,19 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :bug: Bug Fixes
+- [`120fa93`](https://github.com/wgtunnel/android/commit/120fa9319887c39a1d5e6e1c778cdd071f5c1297) - **network**: count tentative IPv6 addresses as usable on Wi-Fi *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`d3fd338`](https://github.com/wgtunnel/android/commit/d3fd338d1ed5a7ad1998029d2c8da1d8f725f542) - release 5.11.0 *(commit by @zaneschepke)*
+
