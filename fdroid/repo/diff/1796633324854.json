@@ -1,0 +1,14 @@
+{
+  "repo": {
+    "timestamp": 1796633334639
+  },
+  "packages": {
+    "com.zaneschepke.wireguardautotunnel": {
+      "versions": {
+        "063f65e33a335333f0d562bc6fb34cc7a1eee4c293c09e4b48e0706cfeb6bb44": {
+          "releaseChannels": null
+        }
+      }
+    }
+  }
+}

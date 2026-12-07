@@ -2,8 +2,8 @@ AuthorName: wgtunnel
 Categories:
     - Connectivity
     - Security
-CurrentVersion: 5.11.0
-CurrentVersionCode: 51100
+CurrentVersion: 5.12.0
+CurrentVersionCode: 51200
 Description: |
     A WireGuard & AmneziaWG VPN client with auto-tunneling, lockdown & proxying.
 
