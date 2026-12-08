@@ -1,0 +1,25 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`14155d6`](https://github.com/wgtunnel/android/commit/14155d63225fa118e59abbd6637da44d11b3acea) - **multihop**: show the entry tunnel's live config *(commit by @zaneschepke)*
+- [`66f32e5`](https://github.com/wgtunnel/android/commit/66f32e564a7f58c70fd538647b34e0092e4bf0b1) - **widget**: add home screen widget to toggle tunnels *(commit by @zaneschepke)*
+
+### :bug: Bug Fixes
+- [`ddb1a37`](https://github.com/wgtunnel/android/commit/ddb1a3765e60c610e009f58f66842b86ff248fc4) - **network**: skip local-only Ethernet as the underlay *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1630 opened by @gtbuchanan*
+
+### :wrench: Chores
+- [`f843156`](https://github.com/wgtunnel/android/commit/f843156eb6a1773dbb1d05620dc1f09c1720c82a) - **deps**: bump core to 1.14.1 *(commit by @zaneschepke)*
+- [`d926c54`](https://github.com/wgtunnel/android/commit/d926c546c6ba9aac989bac4b893997a290b4a662) - release 5.12.0 *(commit by @zaneschepke)*
+
