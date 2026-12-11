@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/wgtunnel/fdroid/main/fdroid/repo",
-    "timestamp": 1796873564463,
+    "timestamp": 1796959841207,
     "categories": {
       "Connectivity": {
         "name": {
@@ -1093,7 +1093,7 @@
           "Security"
         ],
         "issueTracker": "https://github.com/wgtunnel/wgtunnel/issues",
-        "lastUpdated": 1796873540384,
+        "lastUpdated": 1796959818911,
         "license": "MIT",
         "sourceCode": "https://github.com/wgtunnel/android",
         "webSite": "https://wgtunnel.com",
@@ -1187,12 +1187,12 @@
         "preferredSigner": "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80"
       },
       "versions": {
-        "79d52dd9df27381e3173aa2463371e60e9bbea646e263e832bb32c50993225d7": {
-          "added": 1796873540384,
+        "de902ab0f7b287fbc934ea85b40101f3144dad8fed80cb6344a0c1bc111a827a": {
+          "added": 1796959818911,
           "file": {
-            "name": "/wgtunnel-nightly_5.12.1-nightlygit.3b8f84a.apk",
-            "sha256": "79d52dd9df27381e3173aa2463371e60e9bbea646e263e832bb32c50993225d7",
-            "size": 57551788
+            "name": "/wgtunnel-nightly_5.12.1-nightlygit.15340cd.apk",
+            "sha256": "de902ab0f7b287fbc934ea85b40101f3144dad8fed80cb6344a0c1bc111a827a",
+            "size": 57551784
           },
           "manifest": {
             "nativecode": [
@@ -1201,8 +1201,8 @@
               "x86",
               "x86_64"
             ],
-            "versionName": "5.12.1-nightly+git.3b8f84a",
-            "versionCode": 51978,
+            "versionName": "5.12.1-nightly+git.15340cd",
+            "versionCode": 51979,
             "usesSdk": {
               "minSdkVersion": 26,
               "targetSdkVersion": 37
