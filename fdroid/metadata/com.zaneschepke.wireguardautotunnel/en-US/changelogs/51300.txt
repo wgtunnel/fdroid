@@ -1,0 +1,55 @@
+What's new:
+- Auto-tunnel: Wi-Fi stop delay setting, and fixes start/stop loops on unusable Wi-Fi
+- Amnezia interface actions now adds a new STUN mimic
+- Tunnels without an MTU now use 1280 in proxy and lockdown modes, matching VPN
+- Lower battery use with the screen off with optimized stats polling
+- Confirmation before rotating a tunnel's keys
+- Bugfix for tunnels stuck starting when the DNS line has a search domain
+- Bugfix for missing log lines
+- Improved empty tunnels UX, getting started link
+- Various fixes and dependency updates
+
+### ❤️ Thank you to our sponsors
+[BlancVPN](https://getblancvpn.com)
+
+WG Tunnel is made possible by its sponsors. [Become a sponsor](https://wgtunnel.com/sponsors/)
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`38b7b33`](https://github.com/wgtunnel/android/commit/38b7b3312fdeb5ef00152d272863fd3cd3ad24d5) - **ui**: confirm before rotating a tunnel's keys *(commit by @zaneschepke)*
+
+### :bug: Bug Fixes
+- [`899c7fa`](https://github.com/wgtunnel/android/commit/899c7fafbd2b25b23acb14dc1a0abbe6ce02a56e) - **logs**: keep the local logger running and stop losing lines *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1553 opened by @Vitalik93*
+- [`fc71f54`](https://github.com/wgtunnel/android/commit/fc71f54c92c57e40d7836db4570e71786cb4371a) - **auto-tunnel**: stop flapping on unusable Wi-Fi and add a Wi-Fi stop delay *(commit by @zaneschepke)*
+- [`c3d0a92`](https://github.com/wgtunnel/android/commit/c3d0a92d6b2843ea9507e9c5db407f0842b2550a) - **ui**: replace the inline getting started link with buttons *(commit by @zaneschepke)*
+
+### :zap: Performance Improvements
+- [`d810094`](https://github.com/wgtunnel/android/commit/d810094f5abfa2559f332459731f52bb261cd116) - pause stats polling with the screen off, cache MeasureFormat *(commit by @zaneschepke)*
+
+### :recycle: Refactors
+- [`1e8b59a`](https://github.com/wgtunnel/android/commit/1e8b59aa563f07b52d8e11068c13db12e9f92a63) - **logging**: migrate to kermit from timber *(commit by @zaneschepke)*
+- [`8c6b7cc`](https://github.com/wgtunnel/android/commit/8c6b7cc5faf9648999b9c3a8b4b730e3b3883df0) - **ui**: replace the Lottie empty states and drop Lottie *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`0b3798d`](https://github.com/wgtunnel/android/commit/0b3798d6da6ccc14a3ac46148ae672a9044628f6) - **deps**: bump core to 1.14.3 *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1629 opened by @timi35*
+- [`f45f0ad`](https://github.com/wgtunnel/android/commit/f45f0ad22a277377b8d6075a3eaeb4f222367c97) - **deps**: bump agp to 9.5.3 *(commit by @zaneschepke)*
+- [`46db950`](https://github.com/wgtunnel/android/commit/46db950c0e74152fbfba758768a034247318b3e1) - **debug**: silence leak canary false positives *(commit by @zaneschepke)*
+- [`106c37e`](https://github.com/wgtunnel/android/commit/106c37ed8712a319c3e6124c7a3573306bfbc163) - **deps**: fix deprecations, remove legacy code and dependencies *(commit by @zaneschepke)*
+- [`97af196`](https://github.com/wgtunnel/android/commit/97af196ea4bd01294690e87d1396c1ba6eca4cf7) - **deps**: bump ksp to 2.3.15 *(commit by @zaneschepke)*
+- [`54599bc`](https://github.com/wgtunnel/android/commit/54599bc7ef055f68c970166df07b183243bf0e01) - **deps**: bump softprops/action-gh-release from 3.0.4 to 3.0.5 *(PR #1619 by @dependabot[bot])*
+- [`15340cd`](https://github.com/wgtunnel/android/commit/15340cd31fc561bf6918506b5dd6a333fbb3fd45) - move security to org level, update email *(commit by @zaneschepke)*
+- [`7b2b031`](https://github.com/wgtunnel/android/commit/7b2b031d318fbab9b91cf7c742fc8f0794bc2a90) - add leak canary back to version catalog *(commit by @zaneschepke)*
+- [`2699d64`](https://github.com/wgtunnel/android/commit/2699d64452080b8d5e5b1a1d1a7c0159a1f4f097) - release 5.13.0 *(commit by @zaneschepke)*
+
