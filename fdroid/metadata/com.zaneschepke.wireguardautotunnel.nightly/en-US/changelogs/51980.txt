@@ -1,0 +1,16 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`38b7b33`](https://github.com/wgtunnel/android/commit/38b7b3312fdeb5ef00152d272863fd3cd3ad24d5) - **ui**: confirm before rotating a tunnel's keys *(commit by @zaneschepke)*
+
