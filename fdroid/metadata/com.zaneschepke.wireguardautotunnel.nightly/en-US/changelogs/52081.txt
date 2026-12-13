@@ -1,0 +1,21 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :zap: Performance Improvements
+- [`d810094`](https://github.com/wgtunnel/android/commit/d810094f5abfa2559f332459731f52bb261cd116) - pause stats polling with the screen off, cache MeasureFormat *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`7b2b031`](https://github.com/wgtunnel/android/commit/7b2b031d318fbab9b91cf7c742fc8f0794bc2a90) - add leak canary back to version catalog *(commit by @zaneschepke)*
+- [`2699d64`](https://github.com/wgtunnel/android/commit/2699d64452080b8d5e5b1a1d1a7c0159a1f4f097) - release 5.13.0 *(commit by @zaneschepke)*
+- [`b475cbb`](https://github.com/wgtunnel/android/commit/b475cbb2eb7012c09332c088955ef8425b59ed19) - shorten 5.13.0 changelog for play store *(commit by @zaneschepke)*
+
