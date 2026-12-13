@@ -4,7 +4,7 @@ wgtunnel:
   keep_count: 10
   apk_prefix: "wgtunnel-fdroid-v"
   description: |
-    A WireGuard & AmneziaWG VPN client with auto-tunneling, lockdown & proxying.
+    An advanced, open-source VPN client for your WireGuard & AmneziaWG servers.
 
     <b>Features</b>
 
