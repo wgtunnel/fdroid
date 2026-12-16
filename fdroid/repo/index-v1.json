@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797409399361,
+    "timestamp": 1797410398496,
     "version": 30000,
     "name": "WG Tunnel Repository",
     "icon": "icon.png",
@@ -58,8 +58,8 @@
         "Connectivity",
         "Security"
       ],
-      "suggestedVersionName": "5.13.1-nightly+git.46e6b4a",
-      "suggestedVersionCode": "52084",
+      "suggestedVersionName": "5.14.1-nightly+git.03a2265",
+      "suggestedVersionCode": "52186",
       "description": "Nightly development build of WG Tunnel.\n\n<b>Features</b>\n\n- Same as WG Tunnel, with additional features and fixes not yet available in the stable release\n- Separate app ID so it can be installed alongside the stable release\n",
       "issueTracker": "https://github.com/wgtunnel/wgtunnel/issues",
       "license": "MIT",
@@ -68,9 +68,9 @@
       "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "webSite": "https://wgtunnel.com",
       "added": 1795370233466,
-      "icon": "com.zaneschepke.wireguardautotunnel.nightly.52084.png",
+      "icon": "com.zaneschepke.wireguardautotunnel.nightly.52186.png",
       "packageName": "com.zaneschepke.wireguardautotunnel.nightly",
-      "lastUpdated": 1797375163092,
+      "lastUpdated": 1797410374091,
       "localized": {
         "en-US": {
           "featureGraphic": "featureGraphic_vlYqv7_KFoXZ-D1eoRMHWaT6K7i1Ra7fLksYNnEIjfo=.png",
@@ -88,7 +88,7 @@
             "9.png"
           ],
           "tvBanner": "tvBanner_fXn7yHbY5IzQXns7Jk9ZnKSYAPCfU_CgY-pCGsuohKw=.png",
-          "whatsNew": "Nightly build for the latest development version of the app.\n\nSHA-256 fingerprints for the 4096-bit signing certificate:\n```sh\n5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80\n```\n\nTo verify fingerprint:\n```sh\napksigner verify --print-certs [path to APK file] | grep SHA-256\n```\n\n### Changelog\n### :bug: Bug Fixes\n- [`160f9f7`](https://github.com/wgtunnel/android/commit/160f9f78d703ed1a0879c898723dc969271b054d) - **multihop**: apply the entry tunnel's bypassed apps *(commit by @zan"
+          "whatsNew": "Nightly build for the latest development version of the app.\n\nSHA-256 fingerprints for the 4096-bit signing certificate:\n```sh\n5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80\n```\n\nTo verify fingerprint:\n```sh\napksigner verify --print-certs [path to APK file] | grep SHA-256\n```\n\n### Changelog\n### :sparkles: New Features\n- [`fc6588d`](https://github.com/wgtunnel/android/commit/fc6588df69982cb0f479d3620084ba0d22ab9172) - **security**: add bio/pin lock as an app lock option *(commit"
         }
       }
     }
@@ -1166,9 +1166,9 @@
     ],
     "com.zaneschepke.wireguardautotunnel.nightly": [
       {
-        "added": 1797375163092,
-        "apkName": "wgtunnel-nightly_5.13.1-nightlygit.46e6b4a.apk",
-        "hash": "1f7777c87cb2ce38407d550e51a05e2929f96675183e6f5899ed589d97249e61",
+        "added": 1797410374091,
+        "apkName": "wgtunnel-nightly_5.14.1-nightlygit.03a2265.apk",
+        "hash": "63e728af1958f82a10dd6690fd99d8d122723e284cdf225579a8af6f175629c5",
         "hashType": "sha256",
         "minSdkVersion": 26,
         "nativecode": [
@@ -1180,7 +1180,7 @@
         "packageName": "com.zaneschepke.wireguardautotunnel.nightly",
         "sig": "21dad82894453bd1db3f09179d247e3c",
         "signer": "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80",
-        "size": 57587352,
+        "size": 57737688,
         "targetSdkVersion": 37,
         "uses-permission": [
           [
@@ -1248,6 +1248,14 @@
             null
           ],
           [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.USE_FINGERPRINT",
+            null
+          ],
+          [
             "android.permission.CAMERA",
             null
           ],
@@ -1268,8 +1276,8 @@
             28
           ]
         ],
-        "versionCode": 52084,
-        "versionName": "5.13.1-nightly+git.46e6b4a"
+        "versionCode": 52186,
+        "versionName": "5.14.1-nightly+git.03a2265"
       },
       {
         "added": 1796111515885,
