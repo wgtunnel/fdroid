@@ -2,8 +2,8 @@ AuthorName: wgtunnel
 Categories:
     - Connectivity
     - Security
-CurrentVersion: 5.13.0
-CurrentVersionCode: 51300
+CurrentVersion: 5.14.0
+CurrentVersionCode: 51400
 Description: |
     An advanced, open-source VPN client for your WireGuard & AmneziaWG servers.
 

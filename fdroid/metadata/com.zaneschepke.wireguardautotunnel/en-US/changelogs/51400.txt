@@ -1,0 +1,43 @@
+What's new:
+- App lock can now use your fingerprint, face or screen lock
+- Option to choose whether tiles, the widget and shortcuts need unlocking
+- Transit DNS Block now also blocks DNS over TLS and QUIC
+- Auto-tunnel keeps a manual start or stop after a brief disconnect
+- Bugfix for DoH servers with a username and password
+- Bugfix for multihop ignoring the entry tunnel's bypassed apps
+- Bugfix for new lines not showing in long log sessions
+- Various fixes and dependency updates
+
+### ❤️ Thank you to our sponsors
+[BlancVPN](https://getblancvpn.com)
+
+WG Tunnel is made possible by its sponsors. [Become a sponsor](https://wgtunnel.com/sponsors/)
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`fc6588d`](https://github.com/wgtunnel/android/commit/fc6588df69982cb0f479d3620084ba0d22ab9172) - **security**: add bio/pin lock as an app lock option *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #217 opened by @NL-TCH*
+
+### :bug: Bug Fixes
+- [`160f9f7`](https://github.com/wgtunnel/android/commit/160f9f78d703ed1a0879c898723dc969271b054d) - **multihop**: apply the entry tunnel's bypassed apps *(commit by @zaneschepke)*
+- [`d5fa4b7`](https://github.com/wgtunnel/android/commit/d5fa4b78ac205e84866583a042903a5213065833) - **dns**: dns config parsing for DoH with auth *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1405 opened by @Deny-DD*
+- [`3124da7`](https://github.com/wgtunnel/android/commit/3124da7d96783605983bcd42066d062719bd7f6a) - **logs**: keep following new lines once the log buffer is full *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1553 opened by @Vitalik93*
+
+### :wrench: Chores
+- [`b475cbb`](https://github.com/wgtunnel/android/commit/b475cbb2eb7012c09332c088955ef8425b59ed19) - shorten 5.13.0 changelog for play store *(commit by @zaneschepke)*
+- [`d123f52`](https://github.com/wgtunnel/android/commit/d123f5286bd66d93eaa9b3a27d9b4fa8683349cd) - fix readme latest badge *(commit by @zaneschepke)*
+- [`8bba75d`](https://github.com/wgtunnel/android/commit/8bba75db9b9458f0b2ff98fa4efd75180562d73a) - **deps**: bump core to 1.14.9 with shared dns settings logic *(commit by @zaneschepke)*
+- [`03a2265`](https://github.com/wgtunnel/android/commit/03a226539154e4b380ab336a72c0eb98612f92e3) - release 5.14.0 *(commit by @zaneschepke)*
+

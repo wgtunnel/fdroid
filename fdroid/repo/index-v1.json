@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797375181542,
+    "timestamp": 1797409399361,
     "version": 30000,
     "name": "WG Tunnel Repository",
     "icon": "icon.png",
@@ -18,8 +18,8 @@
         "Connectivity",
         "Security"
       ],
-      "suggestedVersionName": "5.13.0",
-      "suggestedVersionCode": "51300",
+      "suggestedVersionName": "5.14.0",
+      "suggestedVersionCode": "51400",
       "description": "An advanced, open-source VPN client for your WireGuard & AmneziaWG servers.\n\nWG Tunnel is a free, open-source client for WireGuard and AmneziaWG. It connects automatically based on your network, keeps your traffic protected, and helps you get past VPN blocking. No ads, no trackers, and no account needed.\n\nWG Tunnel doesn't include any VPN servers. Import a config from your VPN provider or your own server to get started. New to WireGuard? See wgtunnel.com/docs/getting-started\n\nFeatures\n\n\u2022 Auto-tunneling: Turn tunnels on, off, or switch them based on network conditions.\n\u2022 Kill switch: Block all traffic outside the tunnel, even when no tunnel is running.\n\u2022 AmneziaWG obfuscation: Get past VPN blocking with Amnezia obfuscation that works on AmneziaWG and standard WireGuard servers.\n\u2022 Multihop: Send a tunnel through another tunnel, on your device.\n\u2022 Encrypted and split DNS: Use DoH or DoT for DNS and for looking up your server, split DNS by domain, and control stray DNS requests.\n\u2022 Reliable connections: Traffic is protected from the moment a tunnel starts. Tunnels recover from network changes, server address changes, and IPv6 failures without dropping protection.\n\u2022 Split tunneling: Choose which apps use the tunnel.\n\u2022 Local proxy: Use a tunnel as a local SOCKS5 or HTTP proxy, to run it alongside another VPN or share it with other devices.\n\nAlso includes a widget, Quick Settings tiles, app shortcuts, Tasker and MacroDroid automation, app lock, Android TV support, and more.\n\nSee every feature at wgtunnel.com/docs/features\n\nWG Tunnel is an independent project and isn't affiliated with WireGuard or Amnezia. \"WireGuard\" is a registered trademark of Jason A. Donenfeld.\n",
       "issueTracker": "https://github.com/wgtunnel/wgtunnel/issues",
       "license": "MIT",
@@ -27,10 +27,10 @@
       "sourceCode": "https://github.com/wgtunnel/android",
       "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "webSite": "https://wgtunnel.com",
-      "added": 1791756893652,
-      "icon": "com.zaneschepke.wireguardautotunnel.51300.png",
+      "added": 1791803282782,
+      "icon": "com.zaneschepke.wireguardautotunnel.51400.png",
       "packageName": "com.zaneschepke.wireguardautotunnel",
-      "lastUpdated": 1797050785752,
+      "lastUpdated": 1797409370986,
       "localized": {
         "en-US": {
           "featureGraphic": "featureGraphic_w_IthR1DGfyUJHyeJS7P3Q1U9ySK3bumittdxKqWfyw=.png",
@@ -48,7 +48,7 @@
             "9.png"
           ],
           "tvBanner": "tvBanner_01Hvws855Q_SRPcny7hf1Qzb74jBUe4c0wEmBb5GoCg=.png",
-          "whatsNew": "What's new:\n- Auto-tunnel: Wi-Fi stop delay setting, and fixes start/stop loops on unusable Wi-Fi\n- Amnezia interface actions now adds a new STUN mimic\n- Tunnels without an MTU now use 1280 in proxy and lockdown modes, matching VPN\n- Lower battery use with the screen off with optimized stats polling\n- Confirmation before rotating a tunnel's keys\n- Bugfix for tunnels stuck starting when the DNS line has a search domain\n- Bugfix for missing log lines\n- Improved empty tunnels UX, getting started li"
+          "whatsNew": "What's new:\n- App lock can now use your fingerprint, face or screen lock\n- Option to choose whether tiles, the widget and shortcuts need unlocking\n- Transit DNS Block now also blocks DNS over TLS and QUIC\n- Auto-tunnel keeps a manual start or stop after a brief disconnect\n- Bugfix for DoH servers with a username and password\n- Bugfix for multihop ignoring the entry tunnel's bypassed apps\n- Bugfix for new lines not showing in long log sessions\n- Various fixes and dependency updates\n\n### \u2764\ufe0f Thank "
         }
       }
     },
@@ -95,6 +95,116 @@
   ],
   "packages": {
     "com.zaneschepke.wireguardautotunnel": [
+      {
+        "added": 1797409370986,
+        "apkName": "wgtunnel_5.14.0.apk",
+        "hash": "a5b7df36aa50cdd173ab1ca88b8fc8f97f089dec6c653d07167bf4568b411009",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "com.zaneschepke.wireguardautotunnel",
+        "sig": "21dad82894453bd1db3f09179d247e3c",
+        "signer": "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80",
+        "size": 57704415,
+        "targetSdkVersion": 37,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.POST_PROMOTED_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_BACKGROUND_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_LOCAL_NETWORK",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.USE_FINGERPRINT",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "com.zaneschepke.wireguardautotunnel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "moe.shizuku.manager.permission.API_V23",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 51400,
+        "versionName": "5.14.0"
+      },
       {
         "added": 1797050785752,
         "apkName": "wgtunnel_5.13.0.apk",
@@ -1052,116 +1162,6 @@
         ],
         "versionCode": 50801,
         "versionName": "5.8.1"
-      },
-      {
-        "added": 1791756893652,
-        "apkName": "wgtunnel_5.8.0.apk",
-        "hash": "479dc24af8ea45eb44886baf2d5295d1bed5763dc64735ddf64c9dc90669b589",
-        "hashType": "sha256",
-        "minSdkVersion": 26,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "com.zaneschepke.wireguardautotunnel",
-        "sig": "21dad82894453bd1db3f09179d247e3c",
-        "signer": "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80",
-        "size": 55941817,
-        "targetSdkVersion": 37,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.POST_NOTIFICATIONS",
-            null
-          ],
-          [
-            "android.permission.POST_PROMOTED_NOTIFICATIONS",
-            null
-          ],
-          [
-            "android.permission.WRITE_EXTERNAL_STORAGE",
-            28
-          ],
-          [
-            "android.permission.QUERY_ALL_PACKAGES",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
-            null
-          ],
-          [
-            "android.permission.RECEIVE_BOOT_COMPLETED",
-            null
-          ],
-          [
-            "android.permission.ACCESS_WIFI_STATE",
-            null
-          ],
-          [
-            "android.permission.ACCESS_COARSE_LOCATION",
-            null
-          ],
-          [
-            "android.permission.ACCESS_FINE_LOCATION",
-            null
-          ],
-          [
-            "android.permission.ACCESS_BACKGROUND_LOCATION",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.ACCESS_LOCAL_NETWORK",
-            null
-          ],
-          [
-            "android.permission.SCHEDULE_EXACT_ALARM",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED",
-            null
-          ],
-          [
-            "android.permission.CAMERA",
-            null
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "com.zaneschepke.wireguardautotunnel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ],
-          [
-            "moe.shizuku.manager.permission.API_V23",
-            null
-          ],
-          [
-            "android.permission.READ_EXTERNAL_STORAGE",
-            28
-          ]
-        ],
-        "versionCode": 50800,
-        "versionName": "5.8.0"
       }
     ],
     "com.zaneschepke.wireguardautotunnel.nightly": [
