@@ -1,0 +1,22 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :boom: BREAKING CHANGES
+- due to [`1777f7f`](https://github.com/wgtunnel/android/commit/1777f7fa156edbeedd08965884e175966447cf44) - replace Lockdown with a mode independent kill switch *(commit by @zaneschepke)*:
+
+  the Lockdown app mode has been removed. Lockdown users now move to VPN mode with the kill switch on.
+
+
+### :sparkles: New Features
+- [`1777f7f`](https://github.com/wgtunnel/android/commit/1777f7fa156edbeedd08965884e175966447cf44) - **tunnel**: replace Lockdown with a mode independent kill switch *(commit by @zaneschepke)*
+
