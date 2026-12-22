@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797832183012,
+    "timestamp": 1797909935479,
     "version": 30000,
     "name": "WG Tunnel Repository",
     "icon": "icon.png",
@@ -58,8 +58,8 @@
         "Connectivity",
         "Security"
       ],
-      "suggestedVersionName": "5.14.1-nightly+git.d1e9e44",
-      "suggestedVersionCode": "52193",
+      "suggestedVersionName": "5.14.1-nightly+git.9fd09f4",
+      "suggestedVersionCode": "52194",
       "description": "Nightly development build of WG Tunnel.\n\n<b>Features</b>\n\n- Same as WG Tunnel, with additional features and fixes not yet available in the stable release\n- Separate app ID so it can be installed alongside the stable release\n",
       "issueTracker": "https://github.com/wgtunnel/wgtunnel/issues",
       "license": "MIT",
@@ -68,9 +68,9 @@
       "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "webSite": "https://wgtunnel.com",
       "added": 1795370233466,
-      "icon": "com.zaneschepke.wireguardautotunnel.nightly.52193.png",
+      "icon": "com.zaneschepke.wireguardautotunnel.nightly.52194.png",
       "packageName": "com.zaneschepke.wireguardautotunnel.nightly",
-      "lastUpdated": 1797832155423,
+      "lastUpdated": 1797909911777,
       "localized": {
         "en-US": {
           "featureGraphic": "featureGraphic_vlYqv7_KFoXZ-D1eoRMHWaT6K7i1Ra7fLksYNnEIjfo=.png",
@@ -88,7 +88,7 @@
             "9.png"
           ],
           "tvBanner": "tvBanner_fXn7yHbY5IzQXns7Jk9ZnKSYAPCfU_CgY-pCGsuohKw=.png",
-          "whatsNew": "Nightly build for the latest development version of the app.\n\nSHA-256 fingerprints for the 4096-bit signing certificate:\n```sh\n5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80\n```\n\nTo verify fingerprint:\n```sh\napksigner verify --print-certs [path to APK file] | grep SHA-256\n```\n\n### Changelog\n### :bug: Bug Fixes\n- [`d1e9e44`](https://github.com/wgtunnel/android/commit/d1e9e4486ddd496e6598d626f93e003cb001f7b1) - **nightly**: db versioning crash *(commit by @zaneschepke)*\n\n"
+          "whatsNew": "Nightly build for the latest development version of the app.\n\nSHA-256 fingerprints for the 4096-bit signing certificate:\n```sh\n5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80\n```\n\nTo verify fingerprint:\n```sh\napksigner verify --print-certs [path to APK file] | grep SHA-256\n```\n\n### Changelog\n### :sparkles: New Features\n- [`e62057b`](https://github.com/wgtunnel/android/commit/e62057b622673064c2373bc60c8351d1a0ac2ac8) - **auto-tunnel**: fall back to other tunnels when a server is "
         }
       }
     }
@@ -1166,9 +1166,9 @@
     ],
     "com.zaneschepke.wireguardautotunnel.nightly": [
       {
-        "added": 1797832155423,
-        "apkName": "wgtunnel-nightly_5.14.1-nightlygit.d1e9e44.apk",
-        "hash": "e02bfab173a7155fc8cb8ac4999d6202e6a2c8bf99d2713c8846d24543fe5301",
+        "added": 1797909911777,
+        "apkName": "wgtunnel-nightly_5.14.1-nightlygit.9fd09f4.apk",
+        "hash": "733b85db7326da7ccfadf175adfcdb61eec5b0436e3982aebb135e400649d7bd",
         "hashType": "sha256",
         "minSdkVersion": 26,
         "nativecode": [
@@ -1180,7 +1180,7 @@
         "packageName": "com.zaneschepke.wireguardautotunnel.nightly",
         "sig": "21dad82894453bd1db3f09179d247e3c",
         "signer": "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80",
-        "size": 58170120,
+        "size": 58220368,
         "targetSdkVersion": 37,
         "uses-permission": [
           [
@@ -1276,8 +1276,8 @@
             28
           ]
         ],
-        "versionCode": 52193,
-        "versionName": "5.14.1-nightly+git.d1e9e44"
+        "versionCode": 52194,
+        "versionName": "5.14.1-nightly+git.9fd09f4"
       },
       {
         "added": 1796111515885,

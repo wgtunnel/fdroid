@@ -1,0 +1,23 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`e62057b`](https://github.com/wgtunnel/android/commit/e62057b622673064c2373bc60c8351d1a0ac2ac8) - **auto-tunnel**: fall back to other tunnels when a server is unreachable *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #985 opened by @error-reporting*
+
+### :bug: Bug Fixes
+- [`9fd09f4`](https://github.com/wgtunnel/android/commit/9fd09f4a8722be8a38e08ddc92319d4c60b6fb79) - **lint**: read strings with LocalResources and drop translation errors *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`82cb8cd`](https://github.com/wgtunnel/android/commit/82cb8cdbd255f3043d78d73c237aaca025111fe7) - **deps**: bump dependencies, actions and gradle wrapper *(commit by @zaneschepke)*
+
