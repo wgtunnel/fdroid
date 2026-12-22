@@ -42,3 +42,8 @@ If you are a developer and want to publish your own apps right from GitHub Actio
 
 ### [License](LICENSE)
 The license is for the files in this repository, *except* those in the `fdroid` directory. These files *might* be licensed differently; you can use an F-Droid client to get the details for each app.
+
+### Trademarks
+"WG Tunnel" and the WG Tunnel icons are trademarks of Zane Schepke and aren't covered by
+the license. If you copy this repository to host your own apps, replace them with your
+own. See [TRADEMARKS.md](TRADEMARKS.md).
