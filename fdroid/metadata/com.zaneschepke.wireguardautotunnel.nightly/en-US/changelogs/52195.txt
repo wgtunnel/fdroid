@@ -1,0 +1,30 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`78687e1`](https://github.com/wgtunnel/android/commit/78687e11a3d302dc47da90e95659a03134f7c77d) - **theme**: split theme into mode, dark background and accent color *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1361 opened by @Brocman*
+  - :arrow_lower_right: *addresses issue #1011 opened by @Solarunit*
+- [`e59a718`](https://github.com/wgtunnel/android/commit/e59a718747ca52c48cb1b8aad7c7c6719979a427) - **split**: copy and paste app lists via the clipboard *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1420 opened by @wtxsu*
+- [`d9fdb74`](https://github.com/wgtunnel/android/commit/d9fdb7402eb31e92b5de5add6ca9da85ea23e1f9) - **split**: find system apps by search *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1571 opened by @Michailpt*
+
+### :bug: Bug Fixes
+- [`cb7be98`](https://github.com/wgtunnel/android/commit/cb7be98d7ddc6f441d081baeb65457b2b1f38ecb) - **ui**: readable colors on light backgrounds for configs *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`ecc422f`](https://github.com/wgtunnel/android/commit/ecc422f8165f193e55b9e93b4a7803f199a0755d) - fix sponsor links *(commit by @zaneschepke)*
+- [`eccb961`](https://github.com/wgtunnel/android/commit/eccb96140829ef2e82d22f4c377934920b8c935a) - sponsors spacing *(commit by @zaneschepke)*
+- [`5b6d12f`](https://github.com/wgtunnel/android/commit/5b6d12fdc302546207b3f68a5ec207bdef5a9679) - remove unused colors *(commit by @zaneschepke)*
+
