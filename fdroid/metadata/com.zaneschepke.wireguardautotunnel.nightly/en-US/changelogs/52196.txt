@@ -1,0 +1,29 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`d977875`](https://github.com/wgtunnel/android/commit/d977875fb7d9442bedae2df4a99af1b0f8d27a41) - **proxy**: turn AdGuard's proxy on and off with proxy tunnels *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1533 opened by @gitthangbaby*
+- [`6f4b311`](https://github.com/wgtunnel/android/commit/6f4b31127333adc3a11bdc82e59879b4fef6f5a2) - **tv**: clearer D-pad focus with inset and outside rings *(commit by @zaneschepke)*
+
+### :bug: Bug Fixes
+- [`f7f8792`](https://github.com/wgtunnel/android/commit/f7f8792a1fafae0ffd5a590a0453cc91a6b9310f) - **ui**: line up trailing dividers and color the selected sheet check *(commit by @zaneschepke)*
+- [`488d94d`](https://github.com/wgtunnel/android/commit/488d94d4c1d34c76fc2034f21ff8fe350b380317) - **ui**: name the DDNS switch's checked argument *(commit by @zaneschepke)*
+
+### :recycle: Refactors
+- [`686280e`](https://github.com/wgtunnel/android/commit/686280e8f86fe14d99ca84adbc7c48f0bb07865a) - **ui**: move text fields from deprecated api *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`b92edd0`](https://github.com/wgtunnel/android/commit/b92edd0640a1d6840a48e69c7ffb6b4e168bc93f) - **deps**: bump core, grgit, and agp *(commit by @zaneschepke)*
+- [`ac8eb7b`](https://github.com/wgtunnel/android/commit/ac8eb7b3ba87fa819579ceb9e15f718b225adcac) - **deps**: bump softprops/action-gh-release from 3.0.6 to 3.1.0 *(PR #1661 by @dependabot[bot])*
+
