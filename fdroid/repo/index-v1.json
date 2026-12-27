@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798169187620,
+    "timestamp": 1798342131128,
     "version": 30000,
     "name": "WG Tunnel Repository",
     "icon": "icon.png",
@@ -38,6 +38,11 @@
           "phoneScreenshots": [
             "1.png",
             "10.png",
+            "11.png",
+            "12.png",
+            "13.png",
+            "14.png",
+            "15.png",
             "2.png",
             "3.png",
             "4.png",
@@ -58,8 +63,8 @@
         "Connectivity",
         "Security"
       ],
-      "suggestedVersionName": "5.14.1-nightly+git.25681b0",
-      "suggestedVersionCode": "52197",
+      "suggestedVersionName": "5.14.1-nightly+git.2ac8bd7",
+      "suggestedVersionCode": "52199",
       "description": "Nightly development build of WG Tunnel.\n\n<b>Features</b>\n\n- Same as WG Tunnel, with additional features and fixes not yet available in the stable release\n- Separate app ID so it can be installed alongside the stable release\n",
       "issueTracker": "https://github.com/wgtunnel/wgtunnel/issues",
       "license": "MIT",
@@ -68,9 +73,9 @@
       "summary": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "webSite": "https://wgtunnel.com",
       "added": 1795370233466,
-      "icon": "com.zaneschepke.wireguardautotunnel.nightly.52197.png",
+      "icon": "com.zaneschepke.wireguardautotunnel.nightly.52199.png",
       "packageName": "com.zaneschepke.wireguardautotunnel.nightly",
-      "lastUpdated": 1798169169089,
+      "lastUpdated": 1798342103677,
       "localized": {
         "en-US": {
           "featureGraphic": "featureGraphic_vlYqv7_KFoXZ-D1eoRMHWaT6K7i1Ra7fLksYNnEIjfo=.png",
@@ -78,6 +83,11 @@
           "phoneScreenshots": [
             "1.png",
             "10.png",
+            "11.png",
+            "12.png",
+            "13.png",
+            "14.png",
+            "15.png",
             "2.png",
             "3.png",
             "4.png",
@@ -88,7 +98,7 @@
             "9.png"
           ],
           "tvBanner": "tvBanner_fXn7yHbY5IzQXns7Jk9ZnKSYAPCfU_CgY-pCGsuohKw=.png",
-          "whatsNew": "Nightly build for the latest development version of the app.\n\nSHA-256 fingerprints for the 4096-bit signing certificate:\n```sh\n5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80\n```\n\nTo verify fingerprint:\n```sh\napksigner verify --print-certs [path to APK file] | grep SHA-256\n```\n\n### Changelog\n### :sparkles: New Features\n- [`051fdf3`](https://github.com/wgtunnel/android/commit/051fdf3f99e8b3dd0dd64aeb24178716c546f88a) - **backup**: move backups to core with stronger encryption *(c"
+          "whatsNew": "Nightly build for the latest development version of the app.\n\nSHA-256 fingerprints for the 4096-bit signing certificate:\n```sh\n5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80\n```\n\nTo verify fingerprint:\n```sh\napksigner verify --print-certs [path to APK file] | grep SHA-256\n```\n\n### Changelog\n### :wrench: Chores\n- [`2ac8bd7`](https://github.com/wgtunnel/android/commit/2ac8bd7307926c595c262785fa47798ffa2bd9de) - **screenshots**: automate phone and TV store screenshots *(commit by "
         }
       }
     }
@@ -1166,9 +1176,9 @@
     ],
     "com.zaneschepke.wireguardautotunnel.nightly": [
       {
-        "added": 1798169169089,
-        "apkName": "wgtunnel-nightly_5.14.1-nightlygit.25681b0.apk",
-        "hash": "4f95fcb4effe16a0c508c21bfb887add156cc997e1f2d66aff34476c52605d0e",
+        "added": 1798342103677,
+        "apkName": "wgtunnel-nightly_5.14.1-nightlygit.2ac8bd7.apk",
+        "hash": "75fcfed0ac1a5d5b5bfd91125c1b6682809c94ac31559c7f10b064b8edb974b6",
         "hashType": "sha256",
         "minSdkVersion": 26,
         "nativecode": [
@@ -1180,7 +1190,7 @@
         "packageName": "com.zaneschepke.wireguardautotunnel.nightly",
         "sig": "21dad82894453bd1db3f09179d247e3c",
         "signer": "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80",
-        "size": 58340223,
+        "size": 58340219,
         "targetSdkVersion": 37,
         "uses-permission": [
           [
@@ -1276,8 +1286,8 @@
             28
           ]
         ],
-        "versionCode": 52197,
-        "versionName": "5.14.1-nightly+git.25681b0"
+        "versionCode": 52199,
+        "versionName": "5.14.1-nightly+git.2ac8bd7"
       },
       {
         "added": 1796111515885,

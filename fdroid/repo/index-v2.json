@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/wgtunnel/fdroid/main/fdroid/repo",
-    "timestamp": 1798169187620,
+    "timestamp": 1798342131128,
     "categories": {
       "Connectivity": {
         "name": {
@@ -60,53 +60,78 @@
             "en-US": [
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/1.png",
-                "sha256": "c65b91f445f103ee7ebb8ef4bff8ba0e515b3db4d9c3c428e92fabde9a3c1577",
-                "size": 139104
+                "sha256": "d8a73d7e3a22f375bfb968e9abc05c24de7c4481482ebf092b8885d4b193608b",
+                "size": 64211
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/10.png",
+                "sha256": "621cc757a25e4e77c1e6522d84a2dd09d893a8df478d9857ae9889d29b1b4bdc",
+                "size": 80507
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/11.png",
+                "sha256": "a1af5ac07a81c84d3466e3cedb0dffbd2f68f0f63f881a3c3bab885e5d6f59d1",
+                "size": 111930
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/12.png",
+                "sha256": "9acb67a59b837c9b92f83fe492f3061d9ea76545723c9d2f8ac868ea2467781a",
+                "size": 101606
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/13.png",
+                "sha256": "ac154a59233f7d6f712259f2db0caeac17e65c2d7a81f475fa394e24ef29f87e",
+                "size": 35496
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/14.png",
+                "sha256": "e91496675dc4a8d4cecda6544e4cf65cf510aeb70f5bf2247a3ef7a9bfd815cd",
+                "size": 78582
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/15.png",
                 "sha256": "b201a953be8b153b1b83bcc3686a23b192a5260d2995708897416af71a54df24",
                 "size": 87183
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/2.png",
-                "sha256": "e4a3b57c733faa7c5872b2686721d21847eb244a5e816f319fd2384972696472",
-                "size": 134731
+                "sha256": "20a8942076bb7ef09f7230b432197709fc5a2b7448bd8e9d4ad9c079a1c95a5f",
+                "size": 153902
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/3.png",
-                "sha256": "498177901c88dc939918d23b5eca0094c8116cfeffb3333606e3dad522da60e9",
-                "size": 62763
+                "sha256": "84b29ade1bc436ff908666e473f91c8505ebae97479d48d8d0c5207c0479b0dc",
+                "size": 108117
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/4.png",
-                "sha256": "7330e335d63741638558ab1233afd7300b359116e5a93504fc172722af045ac6",
-                "size": 120541
+                "sha256": "92a368e7c28ced0026587683be39b3fe9557898689a2ce36b014d2cdd40bc694",
+                "size": 191084
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/5.png",
-                "sha256": "a1af5ac07a81c84d3466e3cedb0dffbd2f68f0f63f881a3c3bab885e5d6f59d1",
-                "size": 111930
+                "sha256": "19cf485393754e0299fe89cda5ec177241895d4bc28a88a16b5f05391a8cb21b",
+                "size": 164417
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/6.png",
-                "sha256": "9acb67a59b837c9b92f83fe492f3061d9ea76545723c9d2f8ac868ea2467781a",
-                "size": 101606
+                "sha256": "962ab0feb408ede7e059b67c89a75a2f8023deec18a5a732868babba34aa0711",
+                "size": 147527
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/7.png",
-                "sha256": "ac154a59233f7d6f712259f2db0caeac17e65c2d7a81f475fa394e24ef29f87e",
-                "size": 35496
+                "sha256": "eb25a8dcd801cc392535a8da47289f6c174610d56a7bc1c84410d6b17e5ebc1c",
+                "size": 52404
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/8.png",
-                "sha256": "e91496675dc4a8d4cecda6544e4cf65cf510aeb70f5bf2247a3ef7a9bfd815cd",
-                "size": 78582
+                "sha256": "04001a46828ec542a081953457bdbcbfd05156d69842039af093202a0f71642d",
+                "size": 71878
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel/en-US/phoneScreenshots/9.png",
-                "sha256": "b201a953be8b153b1b83bcc3686a23b192a5260d2995708897416af71a54df24",
-                "size": 87183
+                "sha256": "0dd48dcb44867a671ad07c21caa49880254d18826f07623a9bd077917760cfc0",
+                "size": 83138
               }
             ]
           }
@@ -1087,7 +1112,7 @@
           "Security"
         ],
         "issueTracker": "https://github.com/wgtunnel/wgtunnel/issues",
-        "lastUpdated": 1798169169089,
+        "lastUpdated": 1798342103677,
         "license": "MIT",
         "sourceCode": "https://github.com/wgtunnel/android",
         "webSite": "https://wgtunnel.com",
@@ -1110,53 +1135,78 @@
             "en-US": [
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/1.png",
-                "sha256": "c65b91f445f103ee7ebb8ef4bff8ba0e515b3db4d9c3c428e92fabde9a3c1577",
-                "size": 139104
+                "sha256": "d8a73d7e3a22f375bfb968e9abc05c24de7c4481482ebf092b8885d4b193608b",
+                "size": 64211
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/10.png",
+                "sha256": "621cc757a25e4e77c1e6522d84a2dd09d893a8df478d9857ae9889d29b1b4bdc",
+                "size": 80507
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/11.png",
+                "sha256": "a1af5ac07a81c84d3466e3cedb0dffbd2f68f0f63f881a3c3bab885e5d6f59d1",
+                "size": 111930
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/12.png",
+                "sha256": "9acb67a59b837c9b92f83fe492f3061d9ea76545723c9d2f8ac868ea2467781a",
+                "size": 101606
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/13.png",
+                "sha256": "ac154a59233f7d6f712259f2db0caeac17e65c2d7a81f475fa394e24ef29f87e",
+                "size": 35496
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/14.png",
+                "sha256": "e91496675dc4a8d4cecda6544e4cf65cf510aeb70f5bf2247a3ef7a9bfd815cd",
+                "size": 78582
+              },
+              {
+                "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/15.png",
                 "sha256": "b201a953be8b153b1b83bcc3686a23b192a5260d2995708897416af71a54df24",
                 "size": 87183
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/2.png",
-                "sha256": "e4a3b57c733faa7c5872b2686721d21847eb244a5e816f319fd2384972696472",
-                "size": 134731
+                "sha256": "20a8942076bb7ef09f7230b432197709fc5a2b7448bd8e9d4ad9c079a1c95a5f",
+                "size": 153902
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/3.png",
-                "sha256": "498177901c88dc939918d23b5eca0094c8116cfeffb3333606e3dad522da60e9",
-                "size": 62763
+                "sha256": "84b29ade1bc436ff908666e473f91c8505ebae97479d48d8d0c5207c0479b0dc",
+                "size": 108117
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/4.png",
-                "sha256": "7330e335d63741638558ab1233afd7300b359116e5a93504fc172722af045ac6",
-                "size": 120541
+                "sha256": "92a368e7c28ced0026587683be39b3fe9557898689a2ce36b014d2cdd40bc694",
+                "size": 191084
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/5.png",
-                "sha256": "a1af5ac07a81c84d3466e3cedb0dffbd2f68f0f63f881a3c3bab885e5d6f59d1",
-                "size": 111930
+                "sha256": "19cf485393754e0299fe89cda5ec177241895d4bc28a88a16b5f05391a8cb21b",
+                "size": 164417
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/6.png",
-                "sha256": "9acb67a59b837c9b92f83fe492f3061d9ea76545723c9d2f8ac868ea2467781a",
-                "size": 101606
+                "sha256": "962ab0feb408ede7e059b67c89a75a2f8023deec18a5a732868babba34aa0711",
+                "size": 147527
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/7.png",
-                "sha256": "ac154a59233f7d6f712259f2db0caeac17e65c2d7a81f475fa394e24ef29f87e",
-                "size": 35496
+                "sha256": "eb25a8dcd801cc392535a8da47289f6c174610d56a7bc1c84410d6b17e5ebc1c",
+                "size": 52404
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/8.png",
-                "sha256": "e91496675dc4a8d4cecda6544e4cf65cf510aeb70f5bf2247a3ef7a9bfd815cd",
-                "size": 78582
+                "sha256": "04001a46828ec542a081953457bdbcbfd05156d69842039af093202a0f71642d",
+                "size": 71878
               },
               {
                 "name": "/com.zaneschepke.wireguardautotunnel.nightly/en-US/phoneScreenshots/9.png",
-                "sha256": "b201a953be8b153b1b83bcc3686a23b192a5260d2995708897416af71a54df24",
-                "size": 87183
+                "sha256": "0dd48dcb44867a671ad07c21caa49880254d18826f07623a9bd077917760cfc0",
+                "size": 83138
               }
             ]
           }
@@ -1181,12 +1231,12 @@
         "preferredSigner": "5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80"
       },
       "versions": {
-        "4f95fcb4effe16a0c508c21bfb887add156cc997e1f2d66aff34476c52605d0e": {
-          "added": 1798169169089,
+        "75fcfed0ac1a5d5b5bfd91125c1b6682809c94ac31559c7f10b064b8edb974b6": {
+          "added": 1798342103677,
           "file": {
-            "name": "/wgtunnel-nightly_5.14.1-nightlygit.25681b0.apk",
-            "sha256": "4f95fcb4effe16a0c508c21bfb887add156cc997e1f2d66aff34476c52605d0e",
-            "size": 58340223
+            "name": "/wgtunnel-nightly_5.14.1-nightlygit.2ac8bd7.apk",
+            "sha256": "75fcfed0ac1a5d5b5bfd91125c1b6682809c94ac31559c7f10b064b8edb974b6",
+            "size": 58340219
           },
           "manifest": {
             "nativecode": [
@@ -1195,8 +1245,8 @@
               "x86",
               "x86_64"
             ],
-            "versionName": "5.14.1-nightly+git.25681b0",
-            "versionCode": 52197,
+            "versionName": "5.14.1-nightly+git.2ac8bd7",
+            "versionCode": 52199,
             "usesSdk": {
               "minSdkVersion": 26,
               "targetSdkVersion": 37
