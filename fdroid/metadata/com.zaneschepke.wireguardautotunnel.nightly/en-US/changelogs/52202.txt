@@ -1,0 +1,17 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :wrench: Chores
+- [`30ba2fb`](https://github.com/wgtunnel/android/commit/30ba2fba979206deeb3f74ddcc74734be86928dc) - **deps**: bump core to 2.0.0 *(commit by @zaneschepke)*
+- [`6fcd484`](https://github.com/wgtunnel/android/commit/6fcd484c6a28903df025d5e64013e6312091ed33) - **deps**: bump uiautomator to 2.4.1 *(commit by @zaneschepke)*
+
