@@ -1,0 +1,25 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :bug: Bug Fixes
+- [`37900c0`](https://github.com/wgtunnel/android/commit/37900c09fbf82e174311dce953d1229e9abf7952) - **network-monitor**: reduce location access on certain oems *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1669 opened by @Kahz3l*
+- [`78cd559`](https://github.com/wgtunnel/android/commit/78cd5599810fc03d0559f273f01ac6d6dbd1a8f9) - **strings**: finish the recovery attempts description *(commit by @zaneschepke)*
+
+### :recycle: Refactors
+- [`b8c4e89`](https://github.com/wgtunnel/android/commit/b8c4e89d00ea4d322f8d51fee7f652971e886479) - **network-monitor**: minor correctness changes *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`be42de8`](https://github.com/wgtunnel/android/commit/be42de849d8e3ad7b737a3d90512e24462517d20) - **deps**: bump ruby/setup-ruby from 1.349.0 to 1.351.0 *(PR #1668 by @dependabot[bot])*
+- [`ef71478`](https://github.com/wgtunnel/android/commit/ef71478425071b0c7b23d336f11857b8fa3e0a78) - **deps**: bump softprops/action-gh-release from 3.1.0 to 3.1.1 *(PR #1665 by @dependabot[bot])*
+
