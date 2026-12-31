@@ -1,0 +1,23 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`34edef3`](https://github.com/wgtunnel/android/commit/34edef3ff11efc2c2a90f44ee3de7dbb8f36074a) - **health**: show per-peer health and use core's pinger *(commit by @zaneschepke)*
+
+### :bug: Bug Fixes
+- [`125b60e`](https://github.com/wgtunnel/android/commit/125b60ec7e755871d84a266738717684054abca4) - **ui**: padding impacting tunnel selection *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1673 opened by @stephstack*
+
+### :wrench: Chores
+- [`a4665a2`](https://github.com/wgtunnel/android/commit/a4665a2ed09eff4c7f2a9d675be1abff0562ff23) - **deps**: drop accompanist *(commit by @zaneschepke)*
+
