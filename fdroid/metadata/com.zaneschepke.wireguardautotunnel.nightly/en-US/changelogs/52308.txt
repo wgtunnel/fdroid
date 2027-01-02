@@ -1,0 +1,28 @@
+Nightly build for the latest development version of the app.
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :sparkles: New Features
+- [`e539caa`](https://github.com/wgtunnel/android/commit/e539caa38b0f51e3cb384238db7bc95cf876d8de) - **stats**: show the current speed next to transfer totals *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #266 opened by @Solarunit*
+- [`2cba2ef`](https://github.com/wgtunnel/android/commit/2cba2ef6e84eff25325150501f69c2f79e0894d2) - **lang**: New Crowdin updates *(PR #1675 by @zaneschepke)*
+- [`b8bf457`](https://github.com/wgtunnel/android/commit/b8bf4575c7b5e9a2d56e4af7002eb3dbc3273a9d) - **l10n**: auto-generate translations for all languages *(commit by @zaneschepke)*
+- [`69128da`](https://github.com/wgtunnel/android/commit/69128dad51c27e5f72a7580163129bfef1f2221f) - **lang**: New Crowdin updates *(PR #1678 by @zaneschepke)*
+
+### :bug: Bug Fixes
+- [`bade026`](https://github.com/wgtunnel/android/commit/bade0265168125f98c0733227b5610fa9d53362d) - **l10n**: sync partly translated strings from Crowdin *(commit by @zaneschepke)*
+- [`ee58239`](https://github.com/wgtunnel/android/commit/ee58239ed214b2ee9c14c9123ca02479adc81423) - **export**: crash when no file picker available *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`072dcc3`](https://github.com/wgtunnel/android/commit/072dcc3d7394f25d9b49e0619052c91f1b6b8c97) - release 5.15.0 *(commit by @zaneschepke)*
+- [`5d5731e`](https://github.com/wgtunnel/android/commit/5d5731ef596b7ee318007619928f816e349fbb95) - **release**: trim 5.15.0 notes to Google Play's 500 character limit *(commit by @zaneschepke)*
+
