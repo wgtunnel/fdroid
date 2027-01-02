@@ -1,0 +1,97 @@
+What's new:
+- Lockdown is now a kill switch that works in every mode
+- Auto-tunnel can fall back to other tunnels when a server is unreachable
+- Option to leave another VPN app running instead of auto-tunnel taking over
+- Theme now has separate mode, dark background and accent color options
+- Per-peer health and current speed
+- Replace a tunnel's config or update its keys from a new config
+- AdGuard integration for proxy tunnels
+- Stronger backup encryption
+- Translation updates and various fixes
+
+### ❤️ Thank you to our sponsors
+[BlancVPN](https://getblancvpn.com)
+
+WG Tunnel is made possible by its sponsors. [Become a sponsor](https://wgtunnel.com/sponsors/)
+
+SHA-256 fingerprints for the 4096-bit signing certificate:
+```sh
+5204d82e766e8aa14dcbb06dc70aebae2bdd812d4d6203cd521a8a685d7d3d80
+```
+
+To verify fingerprint:
+```sh
+apksigner verify --print-certs [path to APK file] | grep SHA-256
+```
+
+### Changelog
+### :boom: BREAKING CHANGES
+- due to [`1777f7f`](https://github.com/wgtunnel/android/commit/1777f7fa156edbeedd08965884e175966447cf44) - replace Lockdown with a mode independent kill switch *(commit by @zaneschepke)*:
+
+  the Lockdown app mode has been removed. Lockdown users now move to VPN mode with the kill switch on.
+
+
+### :sparkles: New Features
+- [`1777f7f`](https://github.com/wgtunnel/android/commit/1777f7fa156edbeedd08965884e175966447cf44) - **tunnel**: replace Lockdown with a mode independent kill switch *(commit by @zaneschepke)*
+- [`65ab025`](https://github.com/wgtunnel/android/commit/65ab025e3d881e433f8f34b32197bd92fcb6f0b6) - **auto-tunnel**: don't take over another app's VPN *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1282 opened by @lbschenkel*
+- [`e62057b`](https://github.com/wgtunnel/android/commit/e62057b622673064c2373bc60c8351d1a0ac2ac8) - **auto-tunnel**: fall back to other tunnels when a server is unreachable *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #985 opened by @error-reporting*
+- [`78687e1`](https://github.com/wgtunnel/android/commit/78687e11a3d302dc47da90e95659a03134f7c77d) - **theme**: split theme into mode, dark background and accent color *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1361 opened by @Brocman*
+  - :arrow_lower_right: *addresses issue #1011 opened by @Solarunit*
+- [`e59a718`](https://github.com/wgtunnel/android/commit/e59a718747ca52c48cb1b8aad7c7c6719979a427) - **split**: copy and paste app lists via the clipboard *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1420 opened by @wtxsu*
+- [`d9fdb74`](https://github.com/wgtunnel/android/commit/d9fdb7402eb31e92b5de5add6ca9da85ea23e1f9) - **split**: find system apps by search *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1571 opened by @Michailpt*
+- [`d977875`](https://github.com/wgtunnel/android/commit/d977875fb7d9442bedae2df4a99af1b0f8d27a41) - **proxy**: turn AdGuard's proxy on and off with proxy tunnels *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1533 opened by @gitthangbaby*
+- [`6f4b311`](https://github.com/wgtunnel/android/commit/6f4b31127333adc3a11bdc82e59879b4fef6f5a2) - **tv**: clearer D-pad focus with inset and outside rings *(commit by @zaneschepke)*
+- [`051fdf3`](https://github.com/wgtunnel/android/commit/051fdf3f99e8b3dd0dd64aeb24178716c546f88a) - **backup**: move backups to core with stronger encryption *(commit by @zaneschepke)*
+- [`038a474`](https://github.com/wgtunnel/android/commit/038a4740a3a3aa1d48f3ace80d6a4ab57f60a5fa) - **ui**: state icons for status bar, tiles, shortcuts and widget *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #263 opened by @Solarunit*
+- [`25681b0`](https://github.com/wgtunnel/android/commit/25681b04a777fcbcde8b03315657589f194a5d22) - **autotunnel**: Wi-Fi detection setup flow *(commit by @zaneschepke)*
+- [`ad6bd57`](https://github.com/wgtunnel/android/commit/ad6bd576a4418322a072b9749ffaeddd61bdaff3) - **config**: update keys from a new config *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1000 opened by @VA1DER*
+- [`2577823`](https://github.com/wgtunnel/android/commit/2577823bcf2a2c5ac991ac35edd03308d7e40ce8) - **config**: replace a tunnel's config from a new config *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #1218 opened by @dionorgua*
+- [`34edef3`](https://github.com/wgtunnel/android/commit/34edef3ff11efc2c2a90f44ee3de7dbb8f36074a) - **health**: show per-peer health and use core's pinger *(commit by @zaneschepke)*
+- [`e539caa`](https://github.com/wgtunnel/android/commit/e539caa38b0f51e3cb384238db7bc95cf876d8de) - **stats**: show the current speed next to transfer totals *(commit by @zaneschepke)*
+  - :arrow_lower_right: *addresses issue #266 opened by @Solarunit*
+- [`2cba2ef`](https://github.com/wgtunnel/android/commit/2cba2ef6e84eff25325150501f69c2f79e0894d2) - **lang**: New Crowdin updates *(PR #1675 by @zaneschepke)*
+- [`b8bf457`](https://github.com/wgtunnel/android/commit/b8bf4575c7b5e9a2d56e4af7002eb3dbc3273a9d) - **l10n**: auto-generate translations for all languages *(commit by @zaneschepke)*
+- [`69128da`](https://github.com/wgtunnel/android/commit/69128dad51c27e5f72a7580163129bfef1f2221f) - **lang**: New Crowdin updates *(PR #1678 by @zaneschepke)*
+
+### :bug: Bug Fixes
+- [`d1e9e44`](https://github.com/wgtunnel/android/commit/d1e9e4486ddd496e6598d626f93e003cb001f7b1) - **nightly**: db versioning crash *(commit by @zaneschepke)*
+- [`9fd09f4`](https://github.com/wgtunnel/android/commit/9fd09f4a8722be8a38e08ddc92319d4c60b6fb79) - **lint**: read strings with LocalResources and drop translation errors *(commit by @zaneschepke)*
+- [`cb7be98`](https://github.com/wgtunnel/android/commit/cb7be98d7ddc6f441d081baeb65457b2b1f38ecb) - **ui**: readable colors on light backgrounds for configs *(commit by @zaneschepke)*
+- [`f7f8792`](https://github.com/wgtunnel/android/commit/f7f8792a1fafae0ffd5a590a0453cc91a6b9310f) - **ui**: line up trailing dividers and color the selected sheet check *(commit by @zaneschepke)*
+- [`488d94d`](https://github.com/wgtunnel/android/commit/488d94d4c1d34c76fc2034f21ff8fe350b380317) - **ui**: name the DDNS switch's checked argument *(commit by @zaneschepke)*
+- [`37900c0`](https://github.com/wgtunnel/android/commit/37900c09fbf82e174311dce953d1229e9abf7952) - **network-monitor**: reduce location access on certain oems *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1669 opened by @Kahz3l*
+- [`78cd559`](https://github.com/wgtunnel/android/commit/78cd5599810fc03d0559f273f01ac6d6dbd1a8f9) - **strings**: finish the recovery attempts description *(commit by @zaneschepke)*
+- [`125b60e`](https://github.com/wgtunnel/android/commit/125b60ec7e755871d84a266738717684054abca4) - **ui**: padding impacting tunnel selection *(commit by @zaneschepke)*
+  - :arrow_lower_right: *fixes issue #1673 opened by @stephstack*
+- [`bade026`](https://github.com/wgtunnel/android/commit/bade0265168125f98c0733227b5610fa9d53362d) - **l10n**: sync partly translated strings from Crowdin *(commit by @zaneschepke)*
+- [`ee58239`](https://github.com/wgtunnel/android/commit/ee58239ed214b2ee9c14c9123ca02479adc81423) - **export**: crash when no file picker available *(commit by @zaneschepke)*
+
+### :recycle: Refactors
+- [`686280e`](https://github.com/wgtunnel/android/commit/686280e8f86fe14d99ca84adbc7c48f0bb07865a) - **ui**: move text fields from deprecated api *(commit by @zaneschepke)*
+- [`b8c4e89`](https://github.com/wgtunnel/android/commit/b8c4e89d00ea4d322f8d51fee7f652971e886479) - **network-monitor**: minor correctness changes *(commit by @zaneschepke)*
+
+### :wrench: Chores
+- [`82cb8cd`](https://github.com/wgtunnel/android/commit/82cb8cdbd255f3043d78d73c237aaca025111fe7) - **deps**: bump dependencies, actions and gradle wrapper *(commit by @zaneschepke)*
+- [`ecc422f`](https://github.com/wgtunnel/android/commit/ecc422f8165f193e55b9e93b4a7803f199a0755d) - fix sponsor links *(commit by @zaneschepke)*
+- [`eccb961`](https://github.com/wgtunnel/android/commit/eccb96140829ef2e82d22f4c377934920b8c935a) - sponsors spacing *(commit by @zaneschepke)*
+- [`5b6d12f`](https://github.com/wgtunnel/android/commit/5b6d12fdc302546207b3f68a5ec207bdef5a9679) - remove unused colors *(commit by @zaneschepke)*
+- [`b92edd0`](https://github.com/wgtunnel/android/commit/b92edd0640a1d6840a48e69c7ffb6b4e168bc93f) - **deps**: bump core, grgit, and agp *(commit by @zaneschepke)*
+- [`ac8eb7b`](https://github.com/wgtunnel/android/commit/ac8eb7b3ba87fa819579ceb9e15f718b225adcac) - **deps**: bump softprops/action-gh-release from 3.0.6 to 3.1.0 *(PR #1661 by @dependabot[bot])*
+- [`2ac8bd7`](https://github.com/wgtunnel/android/commit/2ac8bd7307926c595c262785fa47798ffa2bd9de) - **screenshots**: automate phone and TV store screenshots *(commit by @zaneschepke)*
+- [`30ba2fb`](https://github.com/wgtunnel/android/commit/30ba2fba979206deeb3f74ddcc74734be86928dc) - **deps**: bump core to 2.0.0 *(commit by @zaneschepke)*
+- [`6fcd484`](https://github.com/wgtunnel/android/commit/6fcd484c6a28903df025d5e64013e6312091ed33) - **deps**: bump uiautomator to 2.4.1 *(commit by @zaneschepke)*
+- [`be42de8`](https://github.com/wgtunnel/android/commit/be42de849d8e3ad7b737a3d90512e24462517d20) - **deps**: bump ruby/setup-ruby from 1.349.0 to 1.351.0 *(PR #1668 by @dependabot[bot])*
+- [`ef71478`](https://github.com/wgtunnel/android/commit/ef71478425071b0c7b23d336f11857b8fa3e0a78) - **deps**: bump softprops/action-gh-release from 3.1.0 to 3.1.1 *(PR #1665 by @dependabot[bot])*
+- [`a4665a2`](https://github.com/wgtunnel/android/commit/a4665a2ed09eff4c7f2a9d675be1abff0562ff23) - **deps**: drop accompanist *(commit by @zaneschepke)*
+- [`072dcc3`](https://github.com/wgtunnel/android/commit/072dcc3d7394f25d9b49e0619052c91f1b6b8c97) - release 5.15.0 *(commit by @zaneschepke)*
+
